@@ -1,7 +1,8 @@
-
 # WPF-RobotCleaner
 <!-- 프로젝트 실행 화면 추가 -->
-<!-- ![RobotCleaner](./images/screenshot.png) -->
+<img width="1280" height="780" alt="1  편집 모드 (장애물 배치 · BFS 미리보기)@1x" src="https://github.com/user-attachments/assets/77d1f91e-2350-40af-8d38-f18830008335" />
+<img width="1280" height="780" alt="2  시뮬레이션 모드 (커버리지 청소)@1x" src="https://github.com/user-attachments/assets/1a49d455-b6da-4819-8bc3-bb67a1816c76" />
+
 
 **WPF 기반 로봇청소기 시뮬레이터**
 
